@@ -1,0 +1,344 @@
+{
+  "generatedAt": "2026-04-30T09:14:20.602Z",
+  "chromaUrl": "http://localhost:8000",
+  "collection": "rag_production_grade_d982be380f",
+  "k": 5,
+  "keywordMode": "bm25",
+  "where": null,
+  "queries": [
+    {
+      "query": "What is cricket?",
+      "retrieval": {
+        "before_vector": [
+          {
+            "source": "vector",
+            "score": 0.7692379,
+            "meta": {
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "charLength": 452,
+              "chunkIndex": 0,
+              "docType": "article",
+              "section": "Document",
+              "loc": {
+                "lines": {
+                  "from": 1,
+                  "to": 8
+                }
+              }
+            },
+            "text": "Cricket quick primer\n\nCricket is a bat-and-ball sport played between two teams of eleven players.\nOne team bats and tries to score runs; the other team bowls and fields to restrict runs and take wickets.\n\nBasic scoring:\n- A run is scored when the two batters successfully run between the wickets after the ball is hit.\n- A boundary is scored if the ball reaches the edge of the field: 4 runs if it bounces, 6 runs if it clears the boundary on the full."
+          },
+          {
+            "source": "vector",
+            "score": 1.0934703,
+            "meta": {
+              "section": "Document",
+              "chunkIndex": 2,
+              "docType": "article",
+              "charLength": 340,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "loc": {
+                "lines": {
+                  "from": 16,
+                  "to": 22
+                }
+              }
+            },
+            "text": "Common match formats:\n- Test cricket: played over up to 5 days, with each team batting twice (two innings).\n- ODI (One Day International): 50 overs per side.\n- T20: 20 overs per side, typically faster-paced and higher scoring.\n\nOvers and balls:\nAn over consists of 6 legal deliveries (balls). Bowlers usually alternate ends after each over."
+          },
+          {
+            "source": "vector",
+            "score": 1.3078561,
+            "meta": {
+              "section": "Document",
+              "chunkIndex": 1,
+              "charLength": 355,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "docType": "article",
+              "loc": {
+                "lines": {
+                  "from": 10,
+                  "to": 14
+                }
+              }
+            },
+            "text": "Ways a batter can be out (examples):\n- Bowled: the ball hits the stumps.\n- Caught: a fielder catches the ball before it hits the ground.\n- LBW (leg before wicket): the ball would have hit the stumps but strikes the batter’s leg first (subject to rules).\n- Run out: the fielding side breaks the stumps with the ball while the batter is out of their ground."
+          }
+        ],
+        "keyword": [
+          {
+            "source": "bm25",
+            "score": 1.3662,
+            "meta": {
+              "section": "Document",
+              "locTo": 8,
+              "charLength": 452,
+              "docType": "article",
+              "locFrom": 1,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "chunkIndex": 0
+            },
+            "text": "Cricket quick primer\n\nCricket is a bat-and-ball sport played between two teams of eleven players.\nOne team bats and tries to score runs; the other team bowls and fields to restrict runs and take wickets.\n\nBasic scoring:\n- A run is scored when the two batters successfully run between the wickets after the ball is hit.\n- A boundary is scored if the ball reaches the edge of the field: 4 runs if it bounces, 6 runs if it clears the boundary on the full."
+          },
+          {
+            "source": "bm25",
+            "score": 0.5099,
+            "meta": {
+              "section": "Document",
+              "locFrom": 16,
+              "chunkIndex": 2,
+              "charLength": 340,
+              "docType": "article",
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "locTo": 22
+            },
+            "text": "Common match formats:\n- Test cricket: played over up to 5 days, with each team batting twice (two innings).\n- ODI (One Day International): 50 overs per side.\n- T20: 20 overs per side, typically faster-paced and higher scoring.\n\nOvers and balls:\nAn over consists of 6 legal deliveries (balls). Bowlers usually alternate ends after each over."
+          },
+          {
+            "source": "bm25",
+            "score": 0.4816,
+            "meta": {
+              "locFrom": 10,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "locTo": 14,
+              "section": "Document",
+              "charLength": 355,
+              "chunkIndex": 1,
+              "docType": "article"
+            },
+            "text": "Ways a batter can be out (examples):\n- Bowled: the ball hits the stumps.\n- Caught: a fielder catches the ball before it hits the ground.\n- LBW (leg before wicket): the ball would have hit the stumps but strikes the batter’s leg first (subject to rules).\n- Run out: the fielding side breaks the stumps with the ball while the batter is out of their ground."
+          }
+        ],
+        "after_hybrid": [
+          {
+            "source": "hybrid",
+            "score": 0.03278688524590164,
+            "meta": {
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "charLength": 452,
+              "chunkIndex": 0,
+              "docType": "article",
+              "section": "Document",
+              "loc": {
+                "lines": {
+                  "from": 1,
+                  "to": 8
+                }
+              }
+            },
+            "text": "Cricket quick primer\n\nCricket is a bat-and-ball sport played between two teams of eleven players.\nOne team bats and tries to score runs; the other team bowls and fields to restrict runs and take wickets.\n\nBasic scoring:\n- A run is scored when the two batters successfully run between the wickets after the ball is hit.\n- A boundary is scored if the ball reaches the edge of the field: 4 runs if it bounces, 6 runs if it clears the boundary on the full."
+          },
+          {
+            "source": "hybrid",
+            "score": 0.03225806451612903,
+            "meta": {
+              "section": "Document",
+              "chunkIndex": 2,
+              "docType": "article",
+              "charLength": 340,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "loc": {
+                "lines": {
+                  "from": 16,
+                  "to": 22
+                }
+              }
+            },
+            "text": "Common match formats:\n- Test cricket: played over up to 5 days, with each team batting twice (two innings).\n- ODI (One Day International): 50 overs per side.\n- T20: 20 overs per side, typically faster-paced and higher scoring.\n\nOvers and balls:\nAn over consists of 6 legal deliveries (balls). Bowlers usually alternate ends after each over."
+          },
+          {
+            "source": "hybrid",
+            "score": 0.031746031746031744,
+            "meta": {
+              "section": "Document",
+              "chunkIndex": 1,
+              "charLength": 355,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "docType": "article",
+              "loc": {
+                "lines": {
+                  "from": 10,
+                  "to": 14
+                }
+              }
+            },
+            "text": "Ways a batter can be out (examples):\n- Bowled: the ball hits the stumps.\n- Caught: a fielder catches the ball before it hits the ground.\n- LBW (leg before wicket): the ball would have hit the stumps but strikes the batter’s leg first (subject to rules).\n- Run out: the fielding side breaks the stumps with the ball while the batter is out of their ground."
+          }
+        ],
+        "rerankUsed": false,
+        "rerankError": "Could not locate file: \"https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/onnx/model_quantized.onnx\"."
+      },
+      "llm": {
+        "before_vector": "Cricket is a bat-and-ball sport played between two teams of eleven players. One team bats to score runs, while the other bowls and fields to restrict runs and take wickets.",
+        "after_hybrid_rerank": "Cricket is a bat-and-ball sport played between two teams of eleven players. One team bats to score runs, while the other bowls and fields to restrict runs and take wickets."
+      }
+    },
+    {
+      "query": "What are the main formats of cricket?",
+      "retrieval": {
+        "before_vector": [
+          {
+            "source": "vector",
+            "score": 0.7650765,
+            "meta": {
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "chunkIndex": 2,
+              "charLength": 340,
+              "docType": "article",
+              "section": "Document",
+              "loc": {
+                "lines": {
+                  "from": 16,
+                  "to": 22
+                }
+              }
+            },
+            "text": "Common match formats:\n- Test cricket: played over up to 5 days, with each team batting twice (two innings).\n- ODI (One Day International): 50 overs per side.\n- T20: 20 overs per side, typically faster-paced and higher scoring.\n\nOvers and balls:\nAn over consists of 6 legal deliveries (balls). Bowlers usually alternate ends after each over."
+          },
+          {
+            "source": "vector",
+            "score": 0.8777854,
+            "meta": {
+              "section": "Document",
+              "docType": "article",
+              "charLength": 452,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "chunkIndex": 0,
+              "loc": {
+                "lines": {
+                  "from": 1,
+                  "to": 8
+                }
+              }
+            },
+            "text": "Cricket quick primer\n\nCricket is a bat-and-ball sport played between two teams of eleven players.\nOne team bats and tries to score runs; the other team bowls and fields to restrict runs and take wickets.\n\nBasic scoring:\n- A run is scored when the two batters successfully run between the wickets after the ball is hit.\n- A boundary is scored if the ball reaches the edge of the field: 4 runs if it bounces, 6 runs if it clears the boundary on the full."
+          },
+          {
+            "source": "vector",
+            "score": 1.1706717,
+            "meta": {
+              "docType": "article",
+              "section": "Document",
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "charLength": 355,
+              "chunkIndex": 1,
+              "loc": {
+                "lines": {
+                  "from": 10,
+                  "to": 14
+                }
+              }
+            },
+            "text": "Ways a batter can be out (examples):\n- Bowled: the ball hits the stumps.\n- Caught: a fielder catches the ball before it hits the ground.\n- LBW (leg before wicket): the ball would have hit the stumps but strikes the batter’s leg first (subject to rules).\n- Run out: the fielding side breaks the stumps with the ball while the batter is out of their ground."
+          }
+        ],
+        "keyword": [
+          {
+            "source": "bm25",
+            "score": 1.7188,
+            "meta": {
+              "section": "Document",
+              "locFrom": 16,
+              "chunkIndex": 2,
+              "charLength": 340,
+              "docType": "article",
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "locTo": 22
+            },
+            "text": "Common match formats:\n- Test cricket: played over up to 5 days, with each team batting twice (two innings).\n- ODI (One Day International): 50 overs per side.\n- T20: 20 overs per side, typically faster-paced and higher scoring.\n\nOvers and balls:\nAn over consists of 6 legal deliveries (balls). Bowlers usually alternate ends after each over."
+          },
+          {
+            "source": "bm25",
+            "score": 1.6680000000000001,
+            "meta": {
+              "section": "Document",
+              "locTo": 8,
+              "charLength": 452,
+              "docType": "article",
+              "locFrom": 1,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "chunkIndex": 0
+            },
+            "text": "Cricket quick primer\n\nCricket is a bat-and-ball sport played between two teams of eleven players.\nOne team bats and tries to score runs; the other team bowls and fields to restrict runs and take wickets.\n\nBasic scoring:\n- A run is scored when the two batters successfully run between the wickets after the ball is hit.\n- A boundary is scored if the ball reaches the edge of the field: 4 runs if it bounces, 6 runs if it clears the boundary on the full."
+          },
+          {
+            "source": "bm25",
+            "score": 1.0732,
+            "meta": {
+              "locFrom": 10,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "locTo": 14,
+              "section": "Document",
+              "charLength": 355,
+              "chunkIndex": 1,
+              "docType": "article"
+            },
+            "text": "Ways a batter can be out (examples):\n- Bowled: the ball hits the stumps.\n- Caught: a fielder catches the ball before it hits the ground.\n- LBW (leg before wicket): the ball would have hit the stumps but strikes the batter’s leg first (subject to rules).\n- Run out: the fielding side breaks the stumps with the ball while the batter is out of their ground."
+          }
+        ],
+        "after_hybrid": [
+          {
+            "source": "hybrid",
+            "score": 0.03278688524590164,
+            "meta": {
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "chunkIndex": 2,
+              "charLength": 340,
+              "docType": "article",
+              "section": "Document",
+              "loc": {
+                "lines": {
+                  "from": 16,
+                  "to": 22
+                }
+              }
+            },
+            "text": "Common match formats:\n- Test cricket: played over up to 5 days, with each team batting twice (two innings).\n- ODI (One Day International): 50 overs per side.\n- T20: 20 overs per side, typically faster-paced and higher scoring.\n\nOvers and balls:\nAn over consists of 6 legal deliveries (balls). Bowlers usually alternate ends after each over."
+          },
+          {
+            "source": "hybrid",
+            "score": 0.03225806451612903,
+            "meta": {
+              "section": "Document",
+              "docType": "article",
+              "charLength": 452,
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "chunkIndex": 0,
+              "loc": {
+                "lines": {
+                  "from": 1,
+                  "to": 8
+                }
+              }
+            },
+            "text": "Cricket quick primer\n\nCricket is a bat-and-ball sport played between two teams of eleven players.\nOne team bats and tries to score runs; the other team bowls and fields to restrict runs and take wickets.\n\nBasic scoring:\n- A run is scored when the two batters successfully run between the wickets after the ball is hit.\n- A boundary is scored if the ball reaches the edge of the field: 4 runs if it bounces, 6 runs if it clears the boundary on the full."
+          },
+          {
+            "source": "hybrid",
+            "score": 0.031746031746031744,
+            "meta": {
+              "docType": "article",
+              "section": "Document",
+              "source": "/Users/subramanyarao/Desktop/webknot/chunking-assignment/rag-production-grade/data/cricket.txt",
+              "charLength": 355,
+              "chunkIndex": 1,
+              "loc": {
+                "lines": {
+                  "from": 10,
+                  "to": 14
+                }
+              }
+            },
+            "text": "Ways a batter can be out (examples):\n- Bowled: the ball hits the stumps.\n- Caught: a fielder catches the ball before it hits the ground.\n- LBW (leg before wicket): the ball would have hit the stumps but strikes the batter’s leg first (subject to rules).\n- Run out: the fielding side breaks the stumps with the ball while the batter is out of their ground."
+          }
+        ],
+        "rerankUsed": false,
+        "rerankError": "Could not locate file: \"https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/main/onnx/model_quantized.onnx\"."
+      },
+      "llm": {
+        "before_vector": "The main formats of cricket are:\n- Test cricket: played over up to 5 days, with each team batting twice.\n- ODI (One Day International): 50 overs per side.\n- T20: 20 overs per side.",
+        "after_hybrid_rerank": "The main formats of cricket are:\n- Test cricket: played over up to 5 days, with each team batting twice.\n- ODI (One Day International): 50 overs per side.\n- T20: 20 overs per side."
+      }
+    }
+  ]
+}

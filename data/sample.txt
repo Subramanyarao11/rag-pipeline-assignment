@@ -1,0 +1,33 @@
+RAG Fundamentals — Notes
+
+Chunking is the process of splitting a document into smaller pieces before embedding and retrieval.
+The choice of chunking strategy affects both retrieval quality and generation quality.
+
+Fixed-size chunking:
+- Splits text into chunks of a chosen size (e.g., 500 tokens).
+- Simple and fast.
+- Can cut through sentences/sections, reducing coherence.
+
+Overlapping chunks:
+- Uses a sliding window so consecutive chunks share content (e.g., 20–30% overlap).
+- Helps preserve context across boundaries.
+- Increases the number of chunks and embedding cost, and can return redundant results.
+
+Semantic chunking:
+- Attempts to split text at semantically meaningful boundaries, such as headings or topic shifts.
+- Often improves chunk coherence and relevance.
+- Can be slower and depends on embedding quality; may create variable chunk sizes.
+
+Precision vs recall tradeoffs:
+- Smaller chunks can improve precision (less irrelevant material per chunk) but may hurt recall if the answer spans multiple chunks.
+- Larger chunks can improve recall but may reduce precision and bring unrelated content into the context window.
+- Overlap can improve recall around boundaries but can harm diversity of top-k results.
+
+Vector database:
+Embeddings are stored in a vector database which supports similarity search.
+Chroma is a common local-first vector database that can run in a Docker container.
+
+Evaluation:
+To compare chunking strategies, run the same set of queries against each strategy,
+inspect top-k retrieved chunks for relevance, and compare the final LLM response quality.
+

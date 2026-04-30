@@ -1,0 +1,23 @@
+Cricket quick primer
+
+Cricket is a bat-and-ball sport played between two teams of eleven players.
+One team bats and tries to score runs; the other team bowls and fields to restrict runs and take wickets.
+
+Basic scoring:
+- A run is scored when the two batters successfully run between the wickets after the ball is hit.
+- A boundary is scored if the ball reaches the edge of the field: 4 runs if it bounces, 6 runs if it clears the boundary on the full.
+
+Ways a batter can be out (examples):
+- Bowled: the ball hits the stumps.
+- Caught: a fielder catches the ball before it hits the ground.
+- LBW (leg before wicket): the ball would have hit the stumps but strikes the batter’s leg first (subject to rules).
+- Run out: the fielding side breaks the stumps with the ball while the batter is out of their ground.
+
+Common match formats:
+- Test cricket: played over up to 5 days, with each team batting twice (two innings).
+- ODI (One Day International): 50 overs per side.
+- T20: 20 overs per side, typically faster-paced and higher scoring.
+
+Overs and balls:
+An over consists of 6 legal deliveries (balls). Bowlers usually alternate ends after each over.
+
